@@ -57,8 +57,8 @@ export const PERSONAL_INFO = {
   email: 'raj1265065@gmail.com',
   phone: '7550283607',
   linkedin: 'https://linkedin.com/in/rajkumar-s-6b1a8236a',
-  photoUrl: '/rajkumar-photo.jpg',
-  resumeUrl: '/Rajkumar_S_Resume.pdf',
+  photoUrl: `${import.meta.env.BASE_URL}rajkumar-photo.jpg`,
+  resumeUrl: `${import.meta.env.BASE_URL}Rajkumar_S_Resume.pdf`,
   resumeFileName: 'Rajkumar_S_Resume.pdf',
   summary:
     'AI/ML Engineer with hands-on experience in Computer Vision, Object Detection, Deep Learning, and NLP. Skilled in building end-to-end AI applications using YOLO, Python, TensorFlow, and modern web frameworks. Experienced in developing predictive models, agentic workflows, and practical computer vision solutions.',
